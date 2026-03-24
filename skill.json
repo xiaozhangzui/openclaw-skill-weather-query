@@ -1,0 +1,9 @@
+{
+  "name": "weather-query",
+  "description": "查询全国及全球城市的实时天气、预报、空气质量、生活指数等信息，支持未来7天预报",
+  "version": "1.0.0",
+  "author": "张太帅",
+  "tags": ["天气", "weather", "预报", "空气质量"],
+  "entry_point": "main.py",
+  "required_env_vars": []
+}
